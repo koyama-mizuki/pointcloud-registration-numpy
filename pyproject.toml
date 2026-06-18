@@ -1,0 +1,25 @@
+[project]
+name = "pointcloud-registration-numpy"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Mizuki",email = "mizuki.k.2.25.2005@icloud.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy (>=2.4.6,<3.0.0)",
+    "matplotlib (>=3.10.9,<4.0.0)"
+]
+
+[tool.poetry]
+package-mode = false
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "black (>=26.5.1,<27.0.0)"
+]
